@@ -135,13 +135,13 @@ footer .big{font-family:"Rubik Spray Paint",cursive;font-weight:400;text-shadow:
 <div class="step"><b>01</b>Follow <a href="https://x.com/STINGZar" target="_blank" rel="noopener" style="text-decoration:underline">@STINGZar</a> on X.</div><div class="step"><b>02</b>Like + quote the GTD post.</div><div class="step"><b>03</b>Paste your wallet in the replies.</div></div><div class="joinbox"><div class="kicker">Join GTD</div><h3 style="font-family:'Archivo Black';font-size:30px;margin:14px 0;text-transform:uppercase">Drop your wallet</h3>
 <input id="wallet" placeholder="0x..." autocomplete="off" spellcheck="false">
 <button class="btn" id="joinBtn" type="button">Join GTD on X</button>
-<p id="joinMsg">Paste wallet, klik join — kebuka X dengan teks siap posting. Jangan lupa follow @STINGZar + quote post GTD-nya.</p></div>
+<p id="joinMsg">Paste your wallet and hit join — X opens with a ready-to-post text. Follow @STINGZar and quote the GTD post.</p></div>
 <script>
 document.getElementById('joinBtn').onclick=function(){
  var w=document.getElementById('wallet').value.trim();
  var m=document.getElementById('joinMsg');
- if(!/^0x[a-fA-F0-9]{40}$/.test(w)){m.textContent='Wallet-nya belum bener, harus 0x + 40 karakter hex.';m.style.color='#ff5e5e';return;}
- m.style.color='';m.textContent='Gas! Posting di X, spot GTD-mu tercatat dari reply itu.';
+ if(!/^0x[a-fA-F0-9]{40}$/.test(w)){m.textContent='That wallet looks off — it should be 0x plus 40 hex characters.';m.style.color='#ff5e5e';return;}
+ m.style.color='';m.textContent='Post it on X — your GTD spot is recorded from that post.';
  var t=encodeURIComponent('I want STINGZ GTD \u{1FABC}\n\n2,222 graffiti jellyfish on Robinhood Chain.\nhoods up. sting out.\n\nmy wallet: '+w+'\n\n@STINGZar #RobinhoodChain #NFT #STINGZ');
  window.open('https://x.com/intent/post?text='+t,'_blank');
 };
