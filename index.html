@@ -94,11 +94,18 @@ section{position:relative}
 .faq details[open]{border-color:var(--lime);background:#101706}
 footer .big{font-family:"Rubik Spray Paint",cursive;font-weight:400;text-shadow:6px 6px 0 rgba(0,0,0,.25)}
 .socials a{clip-path:polygon(4% 0,100% 0,96% 100%,0 100%)}
+
+.mosaic{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;transform:rotate(-2deg)}
+.mosaic img{width:100%;aspect-ratio:1;object-fit:cover;border:5px solid #fff;outline:3px solid var(--ink);box-shadow:8px 8px 0 rgba(166,232,0,.4);transition:.15s}
+.mosaic img:nth-child(odd){transform:rotate(-2deg)}
+.mosaic img:nth-child(even){transform:rotate(2deg) translateY(8px)}
+.mosaic img:hover{transform:scale(1.12) rotate(0);z-index:5;position:relative}
+@media(max-width:980px){.mosaic{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:980px){.nav{display:none}.grid{grid-template-columns:1fr}.duo{min-height:430px}.duo img{width:56vw}.mintcard{grid-template-columns:1fr 1fr}.mintcard div{border-bottom:1px solid var(--line)}.row{grid-template-columns:60px 1fr}.row p{grid-column:2}.waves,.steps,.road{grid-template-columns:1fr}.phase{border-right:0;border-bottom:2px solid var(--line)}.rrow{grid-template-columns:125px 1fr 58px}}
 </style></head><body>
 <header class="top"><div class="logo">STINGZ 🪼</div><nav class="nav"><a href="#lore">Lore</a><a href="#anatomy">Anatomy</a><a href="#mint">Mint</a><a href="#gtd">GTD</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></nav><a class="live" href="#gtd"><span class="dot"></span>GTD OPEN</a></header>
 <main class="hero"><div class="grid"><div><span class="tag">☣️ Toxic tide incoming</span><h1>STINGZ<span class="out">Hoods up</span></h1><div class="sub">2,222 graffiti jellyfish 🪼</div><p>Five toxic eyes. Stitched grins. Graffiti hoods. A mutant jellyfish crew drifting onto Robinhood Chain — every hood different, every sting different.</p><div class="btns"><a class="btn" href="#gtd">Get your GTD</a><a class="btn alt" href="#mint">Mint stages</a></div></div>
-<div class="duo"><img src="assets/hero-x.webp" alt="STINGZ graffiti jellyfish"><img src="assets/hero-rgb.webp" alt="STINGZ glitch jellyfish"><div class="sticker" style="right:4%;bottom:8%">STING OUT ☣️</div></div></div>
+<div class="mosaic"><img src="nft/53.webp" alt="STINGZ #53" loading="lazy"><img src="nft/64.webp" alt="STINGZ #64" loading="lazy"><img src="nft/77.webp" alt="STINGZ #77" loading="lazy"><img src="nft/88.webp" alt="STINGZ #88" loading="lazy"><img src="nft/99.webp" alt="STINGZ #99" loading="lazy"><img src="nft/100.webp" alt="STINGZ #100" loading="lazy"><img src="nft/5.webp" alt="STINGZ #5" loading="lazy"><img src="nft/17.webp" alt="STINGZ #17" loading="lazy"><img src="nft/29.webp" alt="STINGZ #29" loading="lazy"><img src="nft/41.webp" alt="STINGZ #41" loading="lazy"><img src="nft/73.webp" alt="STINGZ #73" loading="lazy"><img src="nft/85.webp" alt="STINGZ #85" loading="lazy"><div class="sticker" style="right:4%;bottom:4%">STING OUT ☣️</div></div></div>
 <div class="mintcard"><div><span>Supply</span><b>2,222</b></div><div><span>Chain</span><b>Robinhood</b></div><div><span>Stage now</span><b>GTD OPEN</b></div><div><span>Mint price</span><b>TBA</b></div></div></main>
 <div class="marquee"><span>STINGZ 🪼 ROBINHOOD CHAIN 🪼 2,222 SUPPLY 🪼 HOODS UP 🪼 STING OUT 🪼 GTD OPEN 🪼 STINGZ 🪼 ROBINHOOD CHAIN 🪼 2,222 SUPPLY 🪼 HOODS UP 🪼 STING OUT 🪼 GTD OPEN 🪼&nbsp;</span></div>
 <section id="lore"><div class="kicker">// The lore</div><h2>Born in the <em>toxic tide</em></h2><p class="lead">They surfaced wearing graffiti hoods, eyes glowing with everything the tide threw at them — targets, skulls, lightning, glitch. 100 original characters, mutated into 2,222 unique STINGZ. No two hoods alike. No two stings alike.</p></section>
