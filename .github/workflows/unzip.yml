@@ -1,0 +1,24 @@
+name: unzip-nft
+on:
+  push:
+    paths:
+      - 'incoming/*.zip'
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip into nft
+        run: |
+          mkdir -p nft
+          for z in incoming/*.zip; do unzip -o "$z" -d nft; rm "$z"; done
+          rmdir incoming 2>/dev/null || true
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Unzip STINGZ nft batch" || echo "nothing"
+          git push
